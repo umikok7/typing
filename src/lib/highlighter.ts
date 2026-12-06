@@ -1,7 +1,9 @@
 import dartGrammar from '@shikijs/langs/dart';
 import goGrammar from '@shikijs/langs/go';
 import javaGrammar from '@shikijs/langs/java';
+import rustGrammar from '@shikijs/langs/rust';
 import tsGrammar from '@shikijs/langs/typescript';
+import zigGrammar from '@shikijs/langs/zig';
 import { createHighlighterCore, createJavaScriptRegexEngine, type HighlighterCore } from 'shiki';
 
 import type { Language } from '@/types/language';
@@ -12,7 +14,9 @@ const SHIKI_LANG: Record<Language, string> = {
   go: 'go',
   TypeScript: 'typescript',
   java: 'java',
-  dart: 'dart'
+  dart: 'dart',
+  zig: 'zig',
+  rust: 'rust'
 };
 
 export interface TokenLine {
@@ -35,7 +39,7 @@ let highlighterPromise: Promise<HighlighterCore> | null = null;
 
 export function getHighlighter(): Promise<HighlighterCore> {
   highlighterPromise ??= createHighlighterCore({
-    langs: [goGrammar, tsGrammar, javaGrammar, dartGrammar],
+    langs: [goGrammar, tsGrammar, javaGrammar, dartGrammar, zigGrammar, rustGrammar],
     themes: editorThemes.map((theme) => theme.raw),
     engine: createJavaScriptRegexEngine({ target: 'auto' })
   }).then((instance) => {

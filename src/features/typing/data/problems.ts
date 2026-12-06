@@ -401,6 +401,208 @@ import validateBinarySearchTreeDartSource from './dart/validate_binary_search_tr
 import wordBreakDartSource from './dart/word_break.dart?raw';
 import wordSearchDartSource from './dart/word_search.dart?raw';
 
+import zig_3sum_source from './zig/3sum.zig?raw';
+import zig_add_two_numbers_source from './zig/add_two_numbers.zig?raw';
+import zig_best_time_to_buy_and_sell_stock_source from './zig/best_time_to_buy_and_sell_stock.zig?raw';
+import zig_binary_tree_inorder_traversal_source from './zig/binary_tree_inorder_traversal.zig?raw';
+import zig_binary_tree_level_order_traversal_source from './zig/binary_tree_level_order_traversal.zig?raw';
+import zig_binary_tree_maximum_path_sum_source from './zig/binary_tree_maximum_path_sum.zig?raw';
+import zig_binary_tree_right_side_view_source from './zig/binary_tree_right_side_view.zig?raw';
+import zig_climbing_stairs_source from './zig/climbing_stairs.zig?raw';
+import zig_coin_change_source from './zig/coin_change.zig?raw';
+import zig_combination_sum_source from './zig/combination_sum.zig?raw';
+import zig_construct_binary_tree_from_preorder_and_inorder_traversal_source from './zig/construct_binary_tree_from_preorder_and_inorder_traversal.zig?raw';
+import zig_container_with_most_water_source from './zig/container_with_most_water.zig?raw';
+import zig_convert_sorted_array_to_binary_search_tree_source from './zig/convert_sorted_array_to_binary_search_tree.zig?raw';
+import zig_copy_list_with_random_pointer_source from './zig/copy_list_with_random_pointer.zig?raw';
+import zig_course_schedule_source from './zig/course_schedule.zig?raw';
+import zig_daily_temperatures_source from './zig/daily_temperatures.zig?raw';
+import zig_decode_string_source from './zig/decode_string.zig?raw';
+import zig_diameter_of_binary_tree_source from './zig/diameter_of_binary_tree.zig?raw';
+import zig_edit_distance_source from './zig/edit_distance.zig?raw';
+import zig_find_first_and_last_position_of_element_in_sorted_array_source from './zig/find_first_and_last_position_of_element_in_sorted_array.zig?raw';
+import zig_find_median_from_data_stream_source from './zig/find_median_from_data_stream.zig?raw';
+import zig_find_minimum_in_rotated_sorted_array_source from './zig/find_minimum_in_rotated_sorted_array.zig?raw';
+import zig_find_the_duplicate_number_source from './zig/find_the_duplicate_number.zig?raw';
+import zig_first_missing_positive_source from './zig/first_missing_positive.zig?raw';
+import zig_flatten_binary_tree_to_linked_list_source from './zig/flatten_binary_tree_to_linked_list.zig?raw';
+import zig_game_of_life_source from './zig/game_of_life.zig?raw';
+import zig_generate_parentheses_source from './zig/generate_parentheses.zig?raw';
+import zig_group_anagrams_source from './zig/group_anagrams.zig?raw';
+import zig_house_robber_source from './zig/house_robber.zig?raw';
+import zig_implement_trie_prefix_tree_source from './zig/implement_trie_prefix_tree.zig?raw';
+import zig_intersection_of_two_linked_lists_source from './zig/intersection_of_two_linked_lists.zig?raw';
+import zig_invert_binary_tree_source from './zig/invert_binary_tree.zig?raw';
+import zig_jump_game_source from './zig/jump_game.zig?raw';
+import zig_jump_game_ii_source from './zig/jump_game_ii.zig?raw';
+import zig_kth_largest_element_in_an_array_source from './zig/kth_largest_element_in_an_array.zig?raw';
+import zig_kth_smallest_element_in_a_bst_source from './zig/kth_smallest_element_in_a_bst.zig?raw';
+import zig_largest_rectangle_in_histogram_source from './zig/largest_rectangle_in_histogram.zig?raw';
+import zig_letter_combinations_of_a_phone_number_source from './zig/letter_combinations_of_a_phone_number.zig?raw';
+import zig_linked_list_cycle_source from './zig/linked_list_cycle.zig?raw';
+import zig_linked_list_cycle_ii_source from './zig/linked_list_cycle_ii.zig?raw';
+import zig_longest_common_subsequence_source from './zig/longest_common_subsequence.zig?raw';
+import zig_longest_consecutive_sequence_source from './zig/longest_consecutive_sequence.zig?raw';
+import zig_longest_increasing_subsequence_source from './zig/longest_increasing_subsequence.zig?raw';
+import zig_longest_palindromic_substring_source from './zig/longest_palindromic_substring.zig?raw';
+import zig_longest_repeating_character_replacement_source from './zig/longest_repeating_character_replacement.zig?raw';
+import zig_longest_substring_without_repeating_characters_source from './zig/longest_substring_without_repeating_characters.zig?raw';
+import zig_longest_valid_parentheses_source from './zig/longest_valid_parentheses.zig?raw';
+import zig_lowest_common_ancestor_of_a_binary_tree_source from './zig/lowest_common_ancestor_of_a_binary_tree.zig?raw';
+import zig_lru_cache_source from './zig/lru_cache.zig?raw';
+import zig_majority_element_source from './zig/majority_element.zig?raw';
+import zig_maximum_depth_of_binary_tree_source from './zig/maximum_depth_of_binary_tree.zig?raw';
+import zig_maximum_product_subarray_source from './zig/maximum_product_subarray.zig?raw';
+import zig_maximum_subarray_source from './zig/maximum_subarray.zig?raw';
+import zig_median_of_two_sorted_arrays_source from './zig/median_of_two_sorted_arrays.zig?raw';
+import zig_merge_intervals_source from './zig/merge_intervals.zig?raw';
+import zig_merge_k_sorted_lists_source from './zig/merge_k_sorted_lists.zig?raw';
+import zig_merge_two_sorted_lists_source from './zig/merge_two_sorted_lists.zig?raw';
+import zig_min_stack_source from './zig/min_stack.zig?raw';
+import zig_minimum_path_sum_source from './zig/minimum_path_sum.zig?raw';
+import zig_minimum_size_subarray_sum_source from './zig/minimum_size_subarray_sum.zig?raw';
+import zig_minimum_window_substring_source from './zig/minimum_window_substring.zig?raw';
+import zig_move_zeroes_source from './zig/move_zeroes.zig?raw';
+import zig_n_queens_source from './zig/n_queens.zig?raw';
+import zig_next_permutation_source from './zig/next_permutation.zig?raw';
+import zig_number_of_islands_source from './zig/number_of_islands.zig?raw';
+import zig_palindrome_partitioning_source from './zig/palindrome_partitioning.zig?raw';
+import zig_partition_equal_subset_sum_source from './zig/partition_equal_subset_sum.zig?raw';
+import zig_partition_labels_source from './zig/partition_labels.zig?raw';
+import zig_pascals_triangle_source from './zig/pascals_triangle.zig?raw';
+import zig_path_sum_iii_source from './zig/path_sum_iii.zig?raw';
+import zig_perfect_squares_source from './zig/perfect_squares.zig?raw';
+import zig_permutations_source from './zig/permutations.zig?raw';
+import zig_product_of_array_except_self_source from './zig/product_of_array_except_self.zig?raw';
+import zig_remove_nth_node_from_end_of_list_source from './zig/remove_nth_node_from_end_of_list.zig?raw';
+import zig_reverse_linked_list_source from './zig/reverse_linked_list.zig?raw';
+import zig_reverse_nodes_in_k_group_source from './zig/reverse_nodes_in_k_group.zig?raw';
+import zig_rotate_array_source from './zig/rotate_array.zig?raw';
+import zig_rotate_image_source from './zig/rotate_image.zig?raw';
+import zig_rotting_oranges_source from './zig/rotting_oranges.zig?raw';
+import zig_search_a_2d_matrix_source from './zig/search_a_2d_matrix.zig?raw';
+import zig_search_a_2d_matrix_ii_source from './zig/search_a_2d_matrix_ii.zig?raw';
+import zig_search_in_rotated_sorted_array_source from './zig/search_in_rotated_sorted_array.zig?raw';
+import zig_search_insert_position_source from './zig/search_insert_position.zig?raw';
+import zig_set_matrix_zeroes_source from './zig/set_matrix_zeroes.zig?raw';
+import zig_single_number_source from './zig/single_number.zig?raw';
+import zig_sliding_window_maximum_source from './zig/sliding_window_maximum.zig?raw';
+import zig_sort_colors_source from './zig/sort_colors.zig?raw';
+import zig_sort_list_source from './zig/sort_list.zig?raw';
+import zig_spiral_matrix_source from './zig/spiral_matrix.zig?raw';
+import zig_subarray_sum_equals_k_source from './zig/subarray_sum_equals_k.zig?raw';
+import zig_subsets_source from './zig/subsets.zig?raw';
+import zig_symmetric_tree_source from './zig/symmetric_tree.zig?raw';
+import zig_top_k_frequent_elements_source from './zig/top_k_frequent_elements.zig?raw';
+import zig_trapping_rain_water_source from './zig/trapping_rain_water.zig?raw';
+import zig_two_sum_source from './zig/two_sum.zig?raw';
+import zig_unique_paths_source from './zig/unique_paths.zig?raw';
+import zig_valid_parentheses_source from './zig/valid_parentheses.zig?raw';
+import zig_validate_binary_search_tree_source from './zig/validate_binary_search_tree.zig?raw';
+import zig_word_break_source from './zig/word_break.zig?raw';
+import zig_word_search_source from './zig/word_search.zig?raw';
+
+import rust_3sum_source from './rust/3sum.rs?raw';
+import rust_add_two_numbers_source from './rust/add_two_numbers.rs?raw';
+import rust_best_time_to_buy_and_sell_stock_source from './rust/best_time_to_buy_and_sell_stock.rs?raw';
+import rust_binary_tree_inorder_traversal_source from './rust/binary_tree_inorder_traversal.rs?raw';
+import rust_binary_tree_level_order_traversal_source from './rust/binary_tree_level_order_traversal.rs?raw';
+import rust_binary_tree_maximum_path_sum_source from './rust/binary_tree_maximum_path_sum.rs?raw';
+import rust_binary_tree_right_side_view_source from './rust/binary_tree_right_side_view.rs?raw';
+import rust_climbing_stairs_source from './rust/climbing_stairs.rs?raw';
+import rust_coin_change_source from './rust/coin_change.rs?raw';
+import rust_combination_sum_source from './rust/combination_sum.rs?raw';
+import rust_construct_binary_tree_from_preorder_and_inorder_traversal_source from './rust/construct_binary_tree_from_preorder_and_inorder_traversal.rs?raw';
+import rust_container_with_most_water_source from './rust/container_with_most_water.rs?raw';
+import rust_convert_sorted_array_to_binary_search_tree_source from './rust/convert_sorted_array_to_binary_search_tree.rs?raw';
+import rust_copy_list_with_random_pointer_source from './rust/copy_list_with_random_pointer.rs?raw';
+import rust_course_schedule_source from './rust/course_schedule.rs?raw';
+import rust_daily_temperatures_source from './rust/daily_temperatures.rs?raw';
+import rust_decode_string_source from './rust/decode_string.rs?raw';
+import rust_diameter_of_binary_tree_source from './rust/diameter_of_binary_tree.rs?raw';
+import rust_edit_distance_source from './rust/edit_distance.rs?raw';
+import rust_find_first_and_last_position_of_element_in_sorted_array_source from './rust/find_first_and_last_position_of_element_in_sorted_array.rs?raw';
+import rust_find_median_from_data_stream_source from './rust/find_median_from_data_stream.rs?raw';
+import rust_find_minimum_in_rotated_sorted_array_source from './rust/find_minimum_in_rotated_sorted_array.rs?raw';
+import rust_find_the_duplicate_number_source from './rust/find_the_duplicate_number.rs?raw';
+import rust_first_missing_positive_source from './rust/first_missing_positive.rs?raw';
+import rust_flatten_binary_tree_to_linked_list_source from './rust/flatten_binary_tree_to_linked_list.rs?raw';
+import rust_game_of_life_source from './rust/game_of_life.rs?raw';
+import rust_generate_parentheses_source from './rust/generate_parentheses.rs?raw';
+import rust_group_anagrams_source from './rust/group_anagrams.rs?raw';
+import rust_house_robber_source from './rust/house_robber.rs?raw';
+import rust_implement_trie_prefix_tree_source from './rust/implement_trie_prefix_tree.rs?raw';
+import rust_intersection_of_two_linked_lists_source from './rust/intersection_of_two_linked_lists.rs?raw';
+import rust_invert_binary_tree_source from './rust/invert_binary_tree.rs?raw';
+import rust_jump_game_source from './rust/jump_game.rs?raw';
+import rust_jump_game_ii_source from './rust/jump_game_ii.rs?raw';
+import rust_kth_largest_element_in_an_array_source from './rust/kth_largest_element_in_an_array.rs?raw';
+import rust_kth_smallest_element_in_a_bst_source from './rust/kth_smallest_element_in_a_bst.rs?raw';
+import rust_largest_rectangle_in_histogram_source from './rust/largest_rectangle_in_histogram.rs?raw';
+import rust_letter_combinations_of_a_phone_number_source from './rust/letter_combinations_of_a_phone_number.rs?raw';
+import rust_linked_list_cycle_source from './rust/linked_list_cycle.rs?raw';
+import rust_linked_list_cycle_ii_source from './rust/linked_list_cycle_ii.rs?raw';
+import rust_longest_common_subsequence_source from './rust/longest_common_subsequence.rs?raw';
+import rust_longest_consecutive_sequence_source from './rust/longest_consecutive_sequence.rs?raw';
+import rust_longest_increasing_subsequence_source from './rust/longest_increasing_subsequence.rs?raw';
+import rust_longest_palindromic_substring_source from './rust/longest_palindromic_substring.rs?raw';
+import rust_longest_repeating_character_replacement_source from './rust/longest_repeating_character_replacement.rs?raw';
+import rust_longest_substring_without_repeating_characters_source from './rust/longest_substring_without_repeating_characters.rs?raw';
+import rust_longest_valid_parentheses_source from './rust/longest_valid_parentheses.rs?raw';
+import rust_lowest_common_ancestor_of_a_binary_tree_source from './rust/lowest_common_ancestor_of_a_binary_tree.rs?raw';
+import rust_lru_cache_source from './rust/lru_cache.rs?raw';
+import rust_majority_element_source from './rust/majority_element.rs?raw';
+import rust_maximum_depth_of_binary_tree_source from './rust/maximum_depth_of_binary_tree.rs?raw';
+import rust_maximum_product_subarray_source from './rust/maximum_product_subarray.rs?raw';
+import rust_maximum_subarray_source from './rust/maximum_subarray.rs?raw';
+import rust_median_of_two_sorted_arrays_source from './rust/median_of_two_sorted_arrays.rs?raw';
+import rust_merge_intervals_source from './rust/merge_intervals.rs?raw';
+import rust_merge_k_sorted_lists_source from './rust/merge_k_sorted_lists.rs?raw';
+import rust_merge_two_sorted_lists_source from './rust/merge_two_sorted_lists.rs?raw';
+import rust_min_stack_source from './rust/min_stack.rs?raw';
+import rust_minimum_path_sum_source from './rust/minimum_path_sum.rs?raw';
+import rust_minimum_size_subarray_sum_source from './rust/minimum_size_subarray_sum.rs?raw';
+import rust_minimum_window_substring_source from './rust/minimum_window_substring.rs?raw';
+import rust_move_zeroes_source from './rust/move_zeroes.rs?raw';
+import rust_n_queens_source from './rust/n_queens.rs?raw';
+import rust_next_permutation_source from './rust/next_permutation.rs?raw';
+import rust_number_of_islands_source from './rust/number_of_islands.rs?raw';
+import rust_palindrome_partitioning_source from './rust/palindrome_partitioning.rs?raw';
+import rust_partition_equal_subset_sum_source from './rust/partition_equal_subset_sum.rs?raw';
+import rust_partition_labels_source from './rust/partition_labels.rs?raw';
+import rust_pascals_triangle_source from './rust/pascals_triangle.rs?raw';
+import rust_path_sum_iii_source from './rust/path_sum_iii.rs?raw';
+import rust_perfect_squares_source from './rust/perfect_squares.rs?raw';
+import rust_permutations_source from './rust/permutations.rs?raw';
+import rust_product_of_array_except_self_source from './rust/product_of_array_except_self.rs?raw';
+import rust_remove_nth_node_from_end_of_list_source from './rust/remove_nth_node_from_end_of_list.rs?raw';
+import rust_reverse_linked_list_source from './rust/reverse_linked_list.rs?raw';
+import rust_reverse_nodes_in_k_group_source from './rust/reverse_nodes_in_k_group.rs?raw';
+import rust_rotate_array_source from './rust/rotate_array.rs?raw';
+import rust_rotate_image_source from './rust/rotate_image.rs?raw';
+import rust_rotting_oranges_source from './rust/rotting_oranges.rs?raw';
+import rust_search_a_2d_matrix_source from './rust/search_a_2d_matrix.rs?raw';
+import rust_search_a_2d_matrix_ii_source from './rust/search_a_2d_matrix_ii.rs?raw';
+import rust_search_in_rotated_sorted_array_source from './rust/search_in_rotated_sorted_array.rs?raw';
+import rust_search_insert_position_source from './rust/search_insert_position.rs?raw';
+import rust_set_matrix_zeroes_source from './rust/set_matrix_zeroes.rs?raw';
+import rust_single_number_source from './rust/single_number.rs?raw';
+import rust_sliding_window_maximum_source from './rust/sliding_window_maximum.rs?raw';
+import rust_sort_colors_source from './rust/sort_colors.rs?raw';
+import rust_sort_list_source from './rust/sort_list.rs?raw';
+import rust_spiral_matrix_source from './rust/spiral_matrix.rs?raw';
+import rust_subarray_sum_equals_k_source from './rust/subarray_sum_equals_k.rs?raw';
+import rust_subsets_source from './rust/subsets.rs?raw';
+import rust_symmetric_tree_source from './rust/symmetric_tree.rs?raw';
+import rust_top_k_frequent_elements_source from './rust/top_k_frequent_elements.rs?raw';
+import rust_trapping_rain_water_source from './rust/trapping_rain_water.rs?raw';
+import rust_two_sum_source from './rust/two_sum.rs?raw';
+import rust_unique_paths_source from './rust/unique_paths.rs?raw';
+import rust_valid_parentheses_source from './rust/valid_parentheses.rs?raw';
+import rust_validate_binary_search_tree_source from './rust/validate_binary_search_tree.rs?raw';
+import rust_word_break_source from './rust/word_break.rs?raw';
+import rust_word_search_source from './rust/word_search.rs?raw';
+
 const baseProblems = [
   {
     id: 'two-sum',
@@ -408,7 +610,7 @@ const baseProblems = [
     title: '两数之和',
     difficulty: 'Easy',
     topic: '哈希表',
-    sources: { go: twoSumSource, TypeScript: twoSumTsSource, java: twoSumJavaSource, dart: twoSumDartSource }
+    sources: { go: twoSumSource, TypeScript: twoSumTsSource, java: twoSumJavaSource, dart: twoSumDartSource, zig: zig_two_sum_source, rust: rust_two_sum_source }
   },
   {
     id: 'add-two-numbers',
@@ -416,7 +618,7 @@ const baseProblems = [
     title: '两数相加',
     difficulty: 'Medium',
     topic: '链表',
-    sources: { go: addTwoNumbersSource, TypeScript: addTwoNumbersTsSource, java: addTwoNumbersJavaSource, dart: addTwoNumbersDartSource }
+    sources: { go: addTwoNumbersSource, TypeScript: addTwoNumbersTsSource, java: addTwoNumbersJavaSource, dart: addTwoNumbersDartSource, zig: zig_add_two_numbers_source, rust: rust_add_two_numbers_source }
   },
   {
     id: 'longest-substring-without-repeating-characters',
@@ -427,7 +629,7 @@ const baseProblems = [
     sources: {
       go: longestSubstringSource,
       TypeScript: longestSubstringTsSource,
-      java: longestSubstringJavaSource, dart: longestSubstringDartSource
+      java: longestSubstringJavaSource, dart: longestSubstringDartSource, zig: zig_longest_substring_without_repeating_characters_source, rust: rust_longest_substring_without_repeating_characters_source
     }
   },
   {
@@ -436,7 +638,7 @@ const baseProblems = [
     title: '寻找两个正序数组的中位数',
     difficulty: 'Hard',
     topic: '二分查找',
-    sources: { go: medianSource, TypeScript: medianTsSource, java: medianJavaSource, dart: medianDartSource }
+    sources: { go: medianSource, TypeScript: medianTsSource, java: medianJavaSource, dart: medianDartSource, zig: zig_median_of_two_sorted_arrays_source, rust: rust_median_of_two_sorted_arrays_source }
   },
   {
     id: 'longest-palindromic-substring',
@@ -447,7 +649,7 @@ const baseProblems = [
     sources: {
       go: longestPalindromeSource,
       TypeScript: longestPalindromeTsSource,
-      java: longestPalindromeJavaSource, dart: longestPalindromeDartSource
+      java: longestPalindromeJavaSource, dart: longestPalindromeDartSource, zig: zig_longest_palindromic_substring_source, rust: rust_longest_palindromic_substring_source
     }
   },
   {
@@ -459,7 +661,7 @@ const baseProblems = [
     sources: {
       go: containerWithMostWaterSource,
       TypeScript: containerWithMostWaterTsSource,
-      java: containerWithMostWaterJavaSource, dart: containerWithMostWaterDartSource
+      java: containerWithMostWaterJavaSource, dart: containerWithMostWaterDartSource, zig: zig_container_with_most_water_source, rust: rust_container_with_most_water_source
     }
   },
   {
@@ -468,7 +670,7 @@ const baseProblems = [
     title: '三数之和',
     difficulty: 'Medium',
     topic: '双指针',
-    sources: { go: threeSumSource, TypeScript: threeSumTsSource, java: threeSumJavaSource, dart: threeSumDartSource }
+    sources: { go: threeSumSource, TypeScript: threeSumTsSource, java: threeSumJavaSource, dart: threeSumDartSource, zig: zig_3sum_source, rust: rust_3sum_source }
   },
   {
     id: 'letter-combinations-of-a-phone-number',
@@ -479,7 +681,7 @@ const baseProblems = [
     sources: {
       go: letterCombinationsSource,
       TypeScript: letterCombinationsTsSource,
-      java: letterCombinationsJavaSource, dart: letterCombinationsDartSource
+      java: letterCombinationsJavaSource, dart: letterCombinationsDartSource, zig: zig_letter_combinations_of_a_phone_number_source, rust: rust_letter_combinations_of_a_phone_number_source
     }
   },
   {
@@ -491,7 +693,7 @@ const baseProblems = [
     sources: {
       go: removeNthFromEndSource,
       TypeScript: removeNthFromEndTsSource,
-      java: removeNthFromEndJavaSource, dart: removeNthFromEndDartSource
+      java: removeNthFromEndJavaSource, dart: removeNthFromEndDartSource, zig: zig_remove_nth_node_from_end_of_list_source, rust: rust_remove_nth_node_from_end_of_list_source
     }
   },
   {
@@ -503,7 +705,7 @@ const baseProblems = [
     sources: {
       go: validParenthesesSource,
       TypeScript: validParenthesesTsSource,
-      java: validParenthesesJavaSource, dart: validParenthesesDartSource
+      java: validParenthesesJavaSource, dart: validParenthesesDartSource, zig: zig_valid_parentheses_source, rust: rust_valid_parentheses_source
     }
   },
   {
@@ -512,7 +714,7 @@ const baseProblems = [
     title: '合并两个有序链表',
     difficulty: 'Easy',
     topic: '链表',
-    sources: { go: mergeTwoListsSource, TypeScript: mergeTwoListsTsSource, java: mergeTwoListsJavaSource, dart: mergeTwoListsDartSource }
+    sources: { go: mergeTwoListsSource, TypeScript: mergeTwoListsTsSource, java: mergeTwoListsJavaSource, dart: mergeTwoListsDartSource, zig: zig_merge_two_sorted_lists_source, rust: rust_merge_two_sorted_lists_source }
   },
   {
     id: 'generate-parentheses',
@@ -523,7 +725,7 @@ const baseProblems = [
     sources: {
       go: generateParenthesisSource,
       TypeScript: generateParenthesisTsSource,
-      java: generateParenthesisJavaSource, dart: generateParenthesisDartSource
+      java: generateParenthesisJavaSource, dart: generateParenthesisDartSource, zig: zig_generate_parentheses_source, rust: rust_generate_parentheses_source
     }
   },
   {
@@ -535,7 +737,7 @@ const baseProblems = [
     sources: {
       go: mergeKSortedListsSource,
       TypeScript: mergeKSortedListsTsSource,
-      java: mergeKSortedListsJavaSource, dart: mergeKSortedListsDartSource
+      java: mergeKSortedListsJavaSource, dart: mergeKSortedListsDartSource, zig: zig_merge_k_sorted_lists_source, rust: rust_merge_k_sorted_lists_source
     }
   },
   {
@@ -547,7 +749,7 @@ const baseProblems = [
     sources: {
       go: reverseNodesInKGroupSource,
       TypeScript: reverseNodesInKGroupTsSource,
-      java: reverseNodesInKGroupJavaSource, dart: reverseNodesInKGroupDartSource
+      java: reverseNodesInKGroupJavaSource, dart: reverseNodesInKGroupDartSource, zig: zig_reverse_nodes_in_k_group_source, rust: rust_reverse_nodes_in_k_group_source
     }
   },
   {
@@ -559,7 +761,7 @@ const baseProblems = [
     sources: {
       go: nextPermutationSource,
       TypeScript: nextPermutationTsSource,
-      java: nextPermutationJavaSource, dart: nextPermutationDartSource
+      java: nextPermutationJavaSource, dart: nextPermutationDartSource, zig: zig_next_permutation_source, rust: rust_next_permutation_source
     }
   },
   {
@@ -571,7 +773,7 @@ const baseProblems = [
     sources: {
       go: longestValidParenthesesSource,
       TypeScript: longestValidParenthesesTsSource,
-      java: longestValidParenthesesJavaSource, dart: longestValidParenthesesDartSource
+      java: longestValidParenthesesJavaSource, dart: longestValidParenthesesDartSource, zig: zig_longest_valid_parentheses_source, rust: rust_longest_valid_parentheses_source
     }
   },
   {
@@ -580,7 +782,7 @@ const baseProblems = [
     title: '搜索旋转排序数组',
     difficulty: 'Medium',
     topic: '二分查找',
-    sources: { go: searchRotatedSource, TypeScript: searchRotatedTsSource, java: searchRotatedJavaSource, dart: searchRotatedDartSource }
+    sources: { go: searchRotatedSource, TypeScript: searchRotatedTsSource, java: searchRotatedJavaSource, dart: searchRotatedDartSource, zig: zig_search_in_rotated_sorted_array_source, rust: rust_search_in_rotated_sorted_array_source }
   },
   {
     id: 'find-first-and-last-position-of-element-in-sorted-array',
@@ -588,7 +790,7 @@ const baseProblems = [
     title: '在排序数组中查找元素的第一个和最后一个位置',
     difficulty: 'Medium',
     topic: '二分查找',
-    sources: { go: findFirstLastSource, TypeScript: findFirstLastTsSource, java: findFirstLastJavaSource, dart: findFirstLastDartSource }
+    sources: { go: findFirstLastSource, TypeScript: findFirstLastTsSource, java: findFirstLastJavaSource, dart: findFirstLastDartSource, zig: zig_find_first_and_last_position_of_element_in_sorted_array_source, rust: rust_find_first_and_last_position_of_element_in_sorted_array_source }
   },
   {
     id: 'search-insert-position',
@@ -599,7 +801,7 @@ const baseProblems = [
     sources: {
       go: searchInsertPositionSource,
       TypeScript: searchInsertPositionTsSource,
-      java: searchInsertPositionJavaSource, dart: searchInsertPositionDartSource
+      java: searchInsertPositionJavaSource, dart: searchInsertPositionDartSource, zig: zig_search_insert_position_source, rust: rust_search_insert_position_source
     }
   },
   {
@@ -611,7 +813,7 @@ const baseProblems = [
     sources: {
       go: combinationSumSource,
       TypeScript: combinationSumTsSource,
-      java: combinationSumJavaSource, dart: combinationSumDartSource
+      java: combinationSumJavaSource, dart: combinationSumDartSource, zig: zig_combination_sum_source, rust: rust_combination_sum_source
     }
   },
   {
@@ -623,7 +825,7 @@ const baseProblems = [
     sources: {
       go: firstMissingPositiveSource,
       TypeScript: firstMissingPositiveTsSource,
-      java: firstMissingPositiveJavaSource, dart: firstMissingPositiveDartSource
+      java: firstMissingPositiveJavaSource, dart: firstMissingPositiveDartSource, zig: zig_first_missing_positive_source, rust: rust_first_missing_positive_source
     }
   },
   {
@@ -635,7 +837,7 @@ const baseProblems = [
     sources: {
       go: trappingRainWaterSource,
       TypeScript: trappingRainWaterTsSource,
-      java: trappingRainWaterJavaSource, dart: trappingRainWaterDartSource
+      java: trappingRainWaterJavaSource, dart: trappingRainWaterDartSource, zig: zig_trapping_rain_water_source, rust: rust_trapping_rain_water_source
     }
   },
   {
@@ -644,7 +846,7 @@ const baseProblems = [
     title: '跳跃游戏 II',
     difficulty: 'Medium',
     topic: '贪心',
-    sources: { go: jumpGameIiSource, TypeScript: jumpGameIiTsSource, java: jumpGameIiJavaSource, dart: jumpGameIiDartSource }
+    sources: { go: jumpGameIiSource, TypeScript: jumpGameIiTsSource, java: jumpGameIiJavaSource, dart: jumpGameIiDartSource, zig: zig_jump_game_ii_source, rust: rust_jump_game_ii_source }
   },
   {
     id: 'permutations',
@@ -652,7 +854,7 @@ const baseProblems = [
     title: '全排列',
     difficulty: 'Medium',
     topic: '回溯',
-    sources: { go: permutationsSource, TypeScript: permutationsTsSource, java: permutationsJavaSource, dart: permutationsDartSource }
+    sources: { go: permutationsSource, TypeScript: permutationsTsSource, java: permutationsJavaSource, dart: permutationsDartSource, zig: zig_permutations_source, rust: rust_permutations_source }
   },
   {
     id: 'rotate-image',
@@ -660,7 +862,7 @@ const baseProblems = [
     title: '旋转图像',
     difficulty: 'Medium',
     topic: '数组',
-    sources: { go: rotateImageSource, TypeScript: rotateImageTsSource, java: rotateImageJavaSource, dart: rotateImageDartSource }
+    sources: { go: rotateImageSource, TypeScript: rotateImageTsSource, java: rotateImageJavaSource, dart: rotateImageDartSource, zig: zig_rotate_image_source, rust: rust_rotate_image_source }
   },
   {
     id: 'group-anagrams',
@@ -668,7 +870,7 @@ const baseProblems = [
     title: '字母异位词分组',
     difficulty: 'Medium',
     topic: '哈希表',
-    sources: { go: groupAnagramsSource, TypeScript: groupAnagramsTsSource, java: groupAnagramsJavaSource, dart: groupAnagramsDartSource }
+    sources: { go: groupAnagramsSource, TypeScript: groupAnagramsTsSource, java: groupAnagramsJavaSource, dart: groupAnagramsDartSource, zig: zig_group_anagrams_source, rust: rust_group_anagrams_source }
   },
   {
     id: 'n-queens',
@@ -676,7 +878,7 @@ const baseProblems = [
     title: 'N 皇后',
     difficulty: 'Hard',
     topic: '回溯',
-    sources: { go: nQueensSource, TypeScript: nQueensTsSource, java: nQueensJavaSource, dart: nQueensDartSource }
+    sources: { go: nQueensSource, TypeScript: nQueensTsSource, java: nQueensJavaSource, dart: nQueensDartSource, zig: zig_n_queens_source, rust: rust_n_queens_source }
   },
   {
     id: 'maximum-subarray',
@@ -684,7 +886,7 @@ const baseProblems = [
     title: '最大子数组和',
     difficulty: 'Easy',
     topic: '动态规划',
-    sources: { go: maxSubArraySource, TypeScript: maxSubArrayTsSource, java: maxSubArrayJavaSource, dart: maxSubArrayDartSource }
+    sources: { go: maxSubArraySource, TypeScript: maxSubArrayTsSource, java: maxSubArrayJavaSource, dart: maxSubArrayDartSource, zig: zig_maximum_subarray_source, rust: rust_maximum_subarray_source }
   },
   {
     id: 'spiral-matrix',
@@ -692,7 +894,7 @@ const baseProblems = [
     title: '螺旋矩阵',
     difficulty: 'Medium',
     topic: '数组',
-    sources: { go: spiralMatrixSource, TypeScript: spiralMatrixTsSource, java: spiralMatrixJavaSource, dart: spiralMatrixDartSource }
+    sources: { go: spiralMatrixSource, TypeScript: spiralMatrixTsSource, java: spiralMatrixJavaSource, dart: spiralMatrixDartSource, zig: zig_spiral_matrix_source, rust: rust_spiral_matrix_source }
   },
   {
     id: 'jump-game',
@@ -700,7 +902,7 @@ const baseProblems = [
     title: '跳跃游戏',
     difficulty: 'Medium',
     topic: '贪心',
-    sources: { go: jumpGameSource, TypeScript: jumpGameTsSource, java: jumpGameJavaSource, dart: jumpGameDartSource }
+    sources: { go: jumpGameSource, TypeScript: jumpGameTsSource, java: jumpGameJavaSource, dart: jumpGameDartSource, zig: zig_jump_game_source, rust: rust_jump_game_source }
   },
   {
     id: 'merge-intervals',
@@ -711,7 +913,7 @@ const baseProblems = [
     sources: {
       go: mergeIntervalsSource,
       TypeScript: mergeIntervalsTsSource,
-      java: mergeIntervalsJavaSource, dart: mergeIntervalsDartSource
+      java: mergeIntervalsJavaSource, dart: mergeIntervalsDartSource, zig: zig_merge_intervals_source, rust: rust_merge_intervals_source
     }
   },
   {
@@ -720,7 +922,7 @@ const baseProblems = [
     title: '不同路径',
     difficulty: 'Medium',
     topic: '动态规划',
-    sources: { go: uniquePathsSource, TypeScript: uniquePathsTsSource, java: uniquePathsJavaSource, dart: uniquePathsDartSource }
+    sources: { go: uniquePathsSource, TypeScript: uniquePathsTsSource, java: uniquePathsJavaSource, dart: uniquePathsDartSource, zig: zig_unique_paths_source, rust: rust_unique_paths_source }
   },
   {
     id: 'minimum-path-sum',
@@ -731,7 +933,7 @@ const baseProblems = [
     sources: {
       go: minimumPathSumSource,
       TypeScript: minimumPathSumTsSource,
-      java: minimumPathSumJavaSource, dart: minimumPathSumDartSource
+      java: minimumPathSumJavaSource, dart: minimumPathSumDartSource, zig: zig_minimum_path_sum_source, rust: rust_minimum_path_sum_source
     }
   },
   {
@@ -743,7 +945,7 @@ const baseProblems = [
     sources: {
       go: climbingStairsSource,
       TypeScript: climbingStairsTsSource,
-      java: climbingStairsJavaSource, dart: climbingStairsDartSource
+      java: climbingStairsJavaSource, dart: climbingStairsDartSource, zig: zig_climbing_stairs_source, rust: rust_climbing_stairs_source
     }
   },
   {
@@ -752,7 +954,7 @@ const baseProblems = [
     title: '编辑距离',
     difficulty: 'Hard',
     topic: '动态规划',
-    sources: { go: editDistanceSource, TypeScript: editDistanceTsSource, java: editDistanceJavaSource, dart: editDistanceDartSource }
+    sources: { go: editDistanceSource, TypeScript: editDistanceTsSource, java: editDistanceJavaSource, dart: editDistanceDartSource, zig: zig_edit_distance_source, rust: rust_edit_distance_source }
   },
   {
     id: 'set-matrix-zeroes',
@@ -763,7 +965,7 @@ const baseProblems = [
     sources: {
       go: setMatrixZeroesSource,
       TypeScript: setMatrixZeroesTsSource,
-      java: setMatrixZeroesJavaSource, dart: setMatrixZeroesDartSource
+      java: setMatrixZeroesJavaSource, dart: setMatrixZeroesDartSource, zig: zig_set_matrix_zeroes_source, rust: rust_set_matrix_zeroes_source
     }
   },
   {
@@ -775,7 +977,7 @@ const baseProblems = [
     sources: {
       go: searchA2dMatrixSource,
       TypeScript: searchA2dMatrixTsSource,
-      java: searchA2dMatrixJavaSource, dart: searchA2dMatrixDartSource
+      java: searchA2dMatrixJavaSource, dart: searchA2dMatrixDartSource, zig: zig_search_a_2d_matrix_source, rust: rust_search_a_2d_matrix_source
     }
   },
   {
@@ -784,7 +986,7 @@ const baseProblems = [
     title: '颜色分类',
     difficulty: 'Medium',
     topic: '双指针',
-    sources: { go: sortColorsSource, TypeScript: sortColorsTsSource, java: sortColorsJavaSource, dart: sortColorsDartSource }
+    sources: { go: sortColorsSource, TypeScript: sortColorsTsSource, java: sortColorsJavaSource, dart: sortColorsDartSource, zig: zig_sort_colors_source, rust: rust_sort_colors_source }
   },
   {
     id: 'minimum-window-substring',
@@ -792,7 +994,7 @@ const baseProblems = [
     title: '最小覆盖子串',
     difficulty: 'Hard',
     topic: '滑动窗口',
-    sources: { go: minWindowSource, TypeScript: minWindowTsSource, java: minWindowJavaSource, dart: minWindowDartSource }
+    sources: { go: minWindowSource, TypeScript: minWindowTsSource, java: minWindowJavaSource, dart: minWindowDartSource, zig: zig_minimum_window_substring_source, rust: rust_minimum_window_substring_source }
   },
   {
     id: 'subsets',
@@ -800,7 +1002,7 @@ const baseProblems = [
     title: '子集',
     difficulty: 'Medium',
     topic: '回溯',
-    sources: { go: subsetsSource, TypeScript: subsetsTsSource, java: subsetsJavaSource, dart: subsetsDartSource }
+    sources: { go: subsetsSource, TypeScript: subsetsTsSource, java: subsetsJavaSource, dart: subsetsDartSource, zig: zig_subsets_source, rust: rust_subsets_source }
   },
   {
     id: 'word-search',
@@ -808,7 +1010,7 @@ const baseProblems = [
     title: '单词搜索',
     difficulty: 'Medium',
     topic: '回溯',
-    sources: { go: wordSearchSource, TypeScript: wordSearchTsSource, java: wordSearchJavaSource, dart: wordSearchDartSource }
+    sources: { go: wordSearchSource, TypeScript: wordSearchTsSource, java: wordSearchJavaSource, dart: wordSearchDartSource, zig: zig_word_search_source, rust: rust_word_search_source }
   },
   {
     id: 'largest-rectangle-in-histogram',
@@ -819,7 +1021,7 @@ const baseProblems = [
     sources: {
       go: largestRectangleSource,
       TypeScript: largestRectangleTsSource,
-      java: largestRectangleJavaSource, dart: largestRectangleDartSource
+      java: largestRectangleJavaSource, dart: largestRectangleDartSource, zig: zig_largest_rectangle_in_histogram_source, rust: rust_largest_rectangle_in_histogram_source
     }
   },
   {
@@ -831,7 +1033,7 @@ const baseProblems = [
     sources: {
       go: binaryTreeInorderSource,
       TypeScript: binaryTreeInorderTsSource,
-      java: binaryTreeInorderJavaSource, dart: binaryTreeInorderDartSource
+      java: binaryTreeInorderJavaSource, dart: binaryTreeInorderDartSource, zig: zig_binary_tree_inorder_traversal_source, rust: rust_binary_tree_inorder_traversal_source
     }
   },
   {
@@ -843,7 +1045,7 @@ const baseProblems = [
     sources: {
       go: validateBinarySearchTreeSource,
       TypeScript: validateBinarySearchTreeTsSource,
-      java: validateBinarySearchTreeJavaSource, dart: validateBinarySearchTreeDartSource
+      java: validateBinarySearchTreeJavaSource, dart: validateBinarySearchTreeDartSource, zig: zig_validate_binary_search_tree_source, rust: rust_validate_binary_search_tree_source
     }
   },
   {
@@ -852,7 +1054,7 @@ const baseProblems = [
     title: '对称二叉树',
     difficulty: 'Easy',
     topic: '二叉树',
-    sources: { go: symmetricTreeSource, TypeScript: symmetricTreeTsSource, java: symmetricTreeJavaSource, dart: symmetricTreeDartSource }
+    sources: { go: symmetricTreeSource, TypeScript: symmetricTreeTsSource, java: symmetricTreeJavaSource, dart: symmetricTreeDartSource, zig: zig_symmetric_tree_source, rust: rust_symmetric_tree_source }
   },
   {
     id: 'binary-tree-level-order-traversal',
@@ -863,7 +1065,7 @@ const baseProblems = [
     sources: {
       go: binaryTreeLevelOrderSource,
       TypeScript: binaryTreeLevelOrderTsSource,
-      java: binaryTreeLevelOrderJavaSource, dart: binaryTreeLevelOrderDartSource
+      java: binaryTreeLevelOrderJavaSource, dart: binaryTreeLevelOrderDartSource, zig: zig_binary_tree_level_order_traversal_source, rust: rust_binary_tree_level_order_traversal_source
     }
   },
   {
@@ -875,7 +1077,7 @@ const baseProblems = [
     sources: {
       go: maximumDepthOfBinaryTreeSource,
       TypeScript: maximumDepthOfBinaryTreeTsSource,
-      java: maximumDepthOfBinaryTreeJavaSource, dart: maximumDepthOfBinaryTreeDartSource
+      java: maximumDepthOfBinaryTreeJavaSource, dart: maximumDepthOfBinaryTreeDartSource, zig: zig_maximum_depth_of_binary_tree_source, rust: rust_maximum_depth_of_binary_tree_source
     }
   },
   {
@@ -887,7 +1089,7 @@ const baseProblems = [
     sources: {
       go: constructBinaryTreeFromPreorderAndInorderTraversalSource,
       TypeScript: constructBinaryTreeFromPreorderAndInorderTraversalTsSource,
-      java: constructBinaryTreeFromPreorderAndInorderTraversalJavaSource, dart: constructBinaryTreeFromPreorderAndInorderTraversalDartSource
+      java: constructBinaryTreeFromPreorderAndInorderTraversalJavaSource, dart: constructBinaryTreeFromPreorderAndInorderTraversalDartSource, zig: zig_construct_binary_tree_from_preorder_and_inorder_traversal_source, rust: rust_construct_binary_tree_from_preorder_and_inorder_traversal_source
     }
   },
   {
@@ -899,7 +1101,7 @@ const baseProblems = [
     sources: {
       go: convertSortedArrayToBinarySearchTreeSource,
       TypeScript: convertSortedArrayToBinarySearchTreeTsSource,
-      java: convertSortedArrayToBinarySearchTreeJavaSource, dart: convertSortedArrayToBinarySearchTreeDartSource
+      java: convertSortedArrayToBinarySearchTreeJavaSource, dart: convertSortedArrayToBinarySearchTreeDartSource, zig: zig_convert_sorted_array_to_binary_search_tree_source, rust: rust_convert_sorted_array_to_binary_search_tree_source
     }
   },
   {
@@ -911,7 +1113,7 @@ const baseProblems = [
     sources: {
       go: flattenBinaryTreeToLinkedListSource,
       TypeScript: flattenBinaryTreeToLinkedListTsSource,
-      java: flattenBinaryTreeToLinkedListJavaSource, dart: flattenBinaryTreeToLinkedListDartSource
+      java: flattenBinaryTreeToLinkedListJavaSource, dart: flattenBinaryTreeToLinkedListDartSource, zig: zig_flatten_binary_tree_to_linked_list_source, rust: rust_flatten_binary_tree_to_linked_list_source
     }
   },
   {
@@ -923,7 +1125,7 @@ const baseProblems = [
     sources: {
       go: pascalsTriangleSource,
       TypeScript: pascalsTriangleTsSource,
-      java: pascalsTriangleJavaSource, dart: pascalsTriangleDartSource
+      java: pascalsTriangleJavaSource, dart: pascalsTriangleDartSource, zig: zig_pascals_triangle_source, rust: rust_pascals_triangle_source
     }
   },
   {
@@ -932,7 +1134,7 @@ const baseProblems = [
     title: '买卖股票的最佳时机',
     difficulty: 'Easy',
     topic: '动态规划',
-    sources: { go: bestTimeSource, TypeScript: bestTimeTsSource, java: bestTimeJavaSource, dart: bestTimeDartSource }
+    sources: { go: bestTimeSource, TypeScript: bestTimeTsSource, java: bestTimeJavaSource, dart: bestTimeDartSource, zig: zig_best_time_to_buy_and_sell_stock_source, rust: rust_best_time_to_buy_and_sell_stock_source }
   },
   {
     id: 'binary-tree-maximum-path-sum',
@@ -943,7 +1145,7 @@ const baseProblems = [
     sources: {
       go: binaryTreeMaximumPathSumSource,
       TypeScript: binaryTreeMaximumPathSumTsSource,
-      java: binaryTreeMaximumPathSumJavaSource, dart: binaryTreeMaximumPathSumDartSource
+      java: binaryTreeMaximumPathSumJavaSource, dart: binaryTreeMaximumPathSumDartSource, zig: zig_binary_tree_maximum_path_sum_source, rust: rust_binary_tree_maximum_path_sum_source
     }
   },
   {
@@ -955,7 +1157,7 @@ const baseProblems = [
     sources: {
       go: longestConsecutiveSource,
       TypeScript: longestConsecutiveTsSource,
-      java: longestConsecutiveJavaSource, dart: longestConsecutiveDartSource
+      java: longestConsecutiveJavaSource, dart: longestConsecutiveDartSource, zig: zig_longest_consecutive_sequence_source, rust: rust_longest_consecutive_sequence_source
     }
   },
   {
@@ -967,7 +1169,7 @@ const baseProblems = [
     sources: {
       go: palindromePartitioningSource,
       TypeScript: palindromePartitioningTsSource,
-      java: palindromePartitioningJavaSource, dart: palindromePartitioningDartSource
+      java: palindromePartitioningJavaSource, dart: palindromePartitioningDartSource, zig: zig_palindrome_partitioning_source, rust: rust_palindrome_partitioning_source
     }
   },
   {
@@ -976,7 +1178,7 @@ const baseProblems = [
     title: '只出现一次的数字',
     difficulty: 'Easy',
     topic: '哈希表',
-    sources: { go: singleNumberSource, TypeScript: singleNumberTsSource, java: singleNumberJavaSource, dart: singleNumberDartSource }
+    sources: { go: singleNumberSource, TypeScript: singleNumberTsSource, java: singleNumberJavaSource, dart: singleNumberDartSource, zig: zig_single_number_source, rust: rust_single_number_source }
   },
   {
     id: 'copy-list-with-random-pointer',
@@ -987,7 +1189,7 @@ const baseProblems = [
     sources: {
       go: copyListWithRandomPointerSource,
       TypeScript: copyListWithRandomPointerTsSource,
-      java: copyListWithRandomPointerJavaSource, dart: copyListWithRandomPointerDartSource
+      java: copyListWithRandomPointerJavaSource, dart: copyListWithRandomPointerDartSource, zig: zig_copy_list_with_random_pointer_source, rust: rust_copy_list_with_random_pointer_source
     }
   },
   {
@@ -996,7 +1198,7 @@ const baseProblems = [
     title: '单词拆分',
     difficulty: 'Medium',
     topic: '动态规划',
-    sources: { go: wordBreakSource, TypeScript: wordBreakTsSource, java: wordBreakJavaSource, dart: wordBreakDartSource }
+    sources: { go: wordBreakSource, TypeScript: wordBreakTsSource, java: wordBreakJavaSource, dart: wordBreakDartSource, zig: zig_word_break_source, rust: rust_word_break_source }
   },
   {
     id: 'linked-list-cycle',
@@ -1007,7 +1209,7 @@ const baseProblems = [
     sources: {
       go: linkedListCycleSource,
       TypeScript: linkedListCycleTsSource,
-      java: linkedListCycleJavaSource, dart: linkedListCycleDartSource
+      java: linkedListCycleJavaSource, dart: linkedListCycleDartSource, zig: zig_linked_list_cycle_source, rust: rust_linked_list_cycle_source
     }
   },
   {
@@ -1019,7 +1221,7 @@ const baseProblems = [
     sources: {
       go: linkedListCycleIiSource,
       TypeScript: linkedListCycleIiTsSource,
-      java: linkedListCycleIiJavaSource, dart: linkedListCycleIiDartSource
+      java: linkedListCycleIiJavaSource, dart: linkedListCycleIiDartSource, zig: zig_linked_list_cycle_ii_source, rust: rust_linked_list_cycle_ii_source
     }
   },
   {
@@ -1028,7 +1230,7 @@ const baseProblems = [
     title: 'LRU 缓存',
     difficulty: 'Medium',
     topic: '设计',
-    sources: { go: lruCacheSource, TypeScript: lruCacheTsSource, java: lruCacheJavaSource, dart: lruCacheDartSource }
+    sources: { go: lruCacheSource, TypeScript: lruCacheTsSource, java: lruCacheJavaSource, dart: lruCacheDartSource, zig: zig_lru_cache_source, rust: rust_lru_cache_source }
   },
   {
     id: 'sort-list',
@@ -1036,7 +1238,7 @@ const baseProblems = [
     title: '排序链表',
     difficulty: 'Medium',
     topic: '链表',
-    sources: { go: sortListSource, TypeScript: sortListTsSource, java: sortListJavaSource, dart: sortListDartSource }
+    sources: { go: sortListSource, TypeScript: sortListTsSource, java: sortListJavaSource, dart: sortListDartSource, zig: zig_sort_list_source, rust: rust_sort_list_source }
   },
   {
     id: 'maximum-product-subarray',
@@ -1047,7 +1249,7 @@ const baseProblems = [
     sources: {
       go: maximumProductSubarraySource,
       TypeScript: maximumProductSubarrayTsSource,
-      java: maximumProductSubarrayJavaSource, dart: maximumProductSubarrayDartSource
+      java: maximumProductSubarrayJavaSource, dart: maximumProductSubarrayDartSource, zig: zig_maximum_product_subarray_source, rust: rust_maximum_product_subarray_source
     }
   },
   {
@@ -1059,7 +1261,7 @@ const baseProblems = [
     sources: {
       go: findMinimumInRotatedSortedArraySource,
       TypeScript: findMinimumInRotatedSortedArrayTsSource,
-      java: findMinimumInRotatedSortedArrayJavaSource, dart: findMinimumInRotatedSortedArrayDartSource
+      java: findMinimumInRotatedSortedArrayJavaSource, dart: findMinimumInRotatedSortedArrayDartSource, zig: zig_find_minimum_in_rotated_sorted_array_source, rust: rust_find_minimum_in_rotated_sorted_array_source
     }
   },
   {
@@ -1068,7 +1270,7 @@ const baseProblems = [
     title: '最小栈',
     difficulty: 'Medium',
     topic: '设计',
-    sources: { go: minStackSource, TypeScript: minStackTsSource, java: minStackJavaSource, dart: minStackDartSource }
+    sources: { go: minStackSource, TypeScript: minStackTsSource, java: minStackJavaSource, dart: minStackDartSource, zig: zig_min_stack_source, rust: rust_min_stack_source }
   },
   {
     id: 'intersection-of-two-linked-lists',
@@ -1079,7 +1281,7 @@ const baseProblems = [
     sources: {
       go: intersectionOfTwoLinkedListsSource,
       TypeScript: intersectionOfTwoLinkedListsTsSource,
-      java: intersectionOfTwoLinkedListsJavaSource, dart: intersectionOfTwoLinkedListsDartSource
+      java: intersectionOfTwoLinkedListsJavaSource, dart: intersectionOfTwoLinkedListsDartSource, zig: zig_intersection_of_two_linked_lists_source, rust: rust_intersection_of_two_linked_lists_source
     }
   },
   {
@@ -1091,7 +1293,7 @@ const baseProblems = [
     sources: {
       go: majorityElementSource,
       TypeScript: majorityElementTsSource,
-      java: majorityElementJavaSource, dart: majorityElementDartSource
+      java: majorityElementJavaSource, dart: majorityElementDartSource, zig: zig_majority_element_source, rust: rust_majority_element_source
     }
   },
   {
@@ -1100,7 +1302,7 @@ const baseProblems = [
     title: '轮转数组',
     difficulty: 'Medium',
     topic: '双指针',
-    sources: { go: rotateArraySource, TypeScript: rotateArrayTsSource, java: rotateArrayJavaSource, dart: rotateArrayDartSource }
+    sources: { go: rotateArraySource, TypeScript: rotateArrayTsSource, java: rotateArrayJavaSource, dart: rotateArrayDartSource, zig: zig_rotate_array_source, rust: rust_rotate_array_source }
   },
   {
     id: 'house-robber',
@@ -1108,7 +1310,7 @@ const baseProblems = [
     title: '打家劫舍',
     difficulty: 'Medium',
     topic: '动态规划',
-    sources: { go: houseRobberSource, TypeScript: houseRobberTsSource, java: houseRobberJavaSource, dart: houseRobberDartSource }
+    sources: { go: houseRobberSource, TypeScript: houseRobberTsSource, java: houseRobberJavaSource, dart: houseRobberDartSource, zig: zig_house_robber_source, rust: rust_house_robber_source }
   },
   {
     id: 'binary-tree-right-side-view',
@@ -1119,7 +1321,7 @@ const baseProblems = [
     sources: {
       go: binaryTreeRightSideViewSource,
       TypeScript: binaryTreeRightSideViewTsSource,
-      java: binaryTreeRightSideViewJavaSource, dart: binaryTreeRightSideViewDartSource
+      java: binaryTreeRightSideViewJavaSource, dart: binaryTreeRightSideViewDartSource, zig: zig_binary_tree_right_side_view_source, rust: rust_binary_tree_right_side_view_source
     }
   },
   {
@@ -1131,7 +1333,7 @@ const baseProblems = [
     sources: {
       go: numberOfIslandsSource,
       TypeScript: numberOfIslandsTsSource,
-      java: numberOfIslandsJavaSource, dart: numberOfIslandsDartSource
+      java: numberOfIslandsJavaSource, dart: numberOfIslandsDartSource, zig: zig_number_of_islands_source, rust: rust_number_of_islands_source
     }
   },
   {
@@ -1140,7 +1342,7 @@ const baseProblems = [
     title: '反转链表',
     difficulty: 'Easy',
     topic: '链表',
-    sources: { go: reverseListSource, TypeScript: reverseListTsSource, java: reverseListJavaSource, dart: reverseListDartSource }
+    sources: { go: reverseListSource, TypeScript: reverseListTsSource, java: reverseListJavaSource, dart: reverseListDartSource, zig: zig_reverse_linked_list_source, rust: rust_reverse_linked_list_source }
   },
   {
     id: 'course-schedule',
@@ -1151,7 +1353,7 @@ const baseProblems = [
     sources: {
       go: courseScheduleSource,
       TypeScript: courseScheduleTsSource,
-      java: courseScheduleJavaSource, dart: courseScheduleDartSource
+      java: courseScheduleJavaSource, dart: courseScheduleDartSource, zig: zig_course_schedule_source, rust: rust_course_schedule_source
     }
   },
   {
@@ -1163,7 +1365,7 @@ const baseProblems = [
     sources: {
       go: implementTriePrefixTreeSource,
       TypeScript: implementTriePrefixTreeTsSource,
-      java: implementTriePrefixTreeJavaSource, dart: implementTriePrefixTreeDartSource
+      java: implementTriePrefixTreeJavaSource, dart: implementTriePrefixTreeDartSource, zig: zig_implement_trie_prefix_tree_source, rust: rust_implement_trie_prefix_tree_source
     }
   },
   {
@@ -1175,7 +1377,7 @@ const baseProblems = [
     sources: {
       go: minimumSizeSubarraySumSource,
       TypeScript: minimumSizeSubarraySumTsSource,
-      java: minimumSizeSubarraySumJavaSource, dart: minimumSizeSubarraySumDartSource
+      java: minimumSizeSubarraySumJavaSource, dart: minimumSizeSubarraySumDartSource, zig: zig_minimum_size_subarray_sum_source, rust: rust_minimum_size_subarray_sum_source
     }
   },
   {
@@ -1187,7 +1389,7 @@ const baseProblems = [
     sources: {
       go: kthLargestElementInAnArraySource,
       TypeScript: kthLargestElementInAnArrayTsSource,
-      java: kthLargestElementInAnArrayJavaSource, dart: kthLargestElementInAnArrayDartSource
+      java: kthLargestElementInAnArrayJavaSource, dart: kthLargestElementInAnArrayDartSource, zig: zig_kth_largest_element_in_an_array_source, rust: rust_kth_largest_element_in_an_array_source
     }
   },
   {
@@ -1199,7 +1401,7 @@ const baseProblems = [
     sources: {
       go: invertBinaryTreeSource,
       TypeScript: invertBinaryTreeTsSource,
-      java: invertBinaryTreeJavaSource, dart: invertBinaryTreeDartSource
+      java: invertBinaryTreeJavaSource, dart: invertBinaryTreeDartSource, zig: zig_invert_binary_tree_source, rust: rust_invert_binary_tree_source
     }
   },
   {
@@ -1211,7 +1413,7 @@ const baseProblems = [
     sources: {
       go: kthSmallestElementInABstSource,
       TypeScript: kthSmallestElementInABstTsSource,
-      java: kthSmallestElementInABstJavaSource, dart: kthSmallestElementInABstDartSource
+      java: kthSmallestElementInABstJavaSource, dart: kthSmallestElementInABstDartSource, zig: zig_kth_smallest_element_in_a_bst_source, rust: rust_kth_smallest_element_in_a_bst_source
     }
   },
   {
@@ -1223,7 +1425,7 @@ const baseProblems = [
     sources: {
       go: lowestCommonAncestorOfABinaryTreeSource,
       TypeScript: lowestCommonAncestorOfABinaryTreeTsSource,
-      java: lowestCommonAncestorOfABinaryTreeJavaSource, dart: lowestCommonAncestorOfABinaryTreeDartSource
+      java: lowestCommonAncestorOfABinaryTreeJavaSource, dart: lowestCommonAncestorOfABinaryTreeDartSource, zig: zig_lowest_common_ancestor_of_a_binary_tree_source, rust: rust_lowest_common_ancestor_of_a_binary_tree_source
     }
   },
   {
@@ -1235,7 +1437,7 @@ const baseProblems = [
     sources: {
       go: productOfArrayExceptSelfSource,
       TypeScript: productOfArrayExceptSelfTsSource,
-      java: productOfArrayExceptSelfJavaSource, dart: productOfArrayExceptSelfDartSource
+      java: productOfArrayExceptSelfJavaSource, dart: productOfArrayExceptSelfDartSource, zig: zig_product_of_array_except_self_source, rust: rust_product_of_array_except_self_source
     }
   },
   {
@@ -1247,7 +1449,7 @@ const baseProblems = [
     sources: {
       go: slidingWindowMaximumSource,
       TypeScript: slidingWindowMaximumTsSource,
-      java: slidingWindowMaximumJavaSource, dart: slidingWindowMaximumDartSource
+      java: slidingWindowMaximumJavaSource, dart: slidingWindowMaximumDartSource, zig: zig_sliding_window_maximum_source, rust: rust_sliding_window_maximum_source
     }
   },
   {
@@ -1259,7 +1461,7 @@ const baseProblems = [
     sources: {
       go: searchA2dMatrixIiSource,
       TypeScript: searchA2dMatrixIiTsSource,
-      java: searchA2dMatrixIiJavaSource, dart: searchA2dMatrixIiDartSource
+      java: searchA2dMatrixIiJavaSource, dart: searchA2dMatrixIiDartSource, zig: zig_search_a_2d_matrix_ii_source, rust: rust_search_a_2d_matrix_ii_source
     }
   },
   {
@@ -1271,7 +1473,7 @@ const baseProblems = [
     sources: {
       go: perfectSquaresSource,
       TypeScript: perfectSquaresTsSource,
-      java: perfectSquaresJavaSource, dart: perfectSquaresDartSource
+      java: perfectSquaresJavaSource, dart: perfectSquaresDartSource, zig: zig_perfect_squares_source, rust: rust_perfect_squares_source
     }
   },
   {
@@ -1280,7 +1482,7 @@ const baseProblems = [
     title: '移动零',
     difficulty: 'Easy',
     topic: '双指针',
-    sources: { go: moveZeroesSource, TypeScript: moveZeroesTsSource, java: moveZeroesJavaSource, dart: moveZeroesDartSource }
+    sources: { go: moveZeroesSource, TypeScript: moveZeroesTsSource, java: moveZeroesJavaSource, dart: moveZeroesDartSource, zig: zig_move_zeroes_source, rust: rust_move_zeroes_source }
   },
   {
     id: 'find-the-duplicate-number',
@@ -1291,7 +1493,7 @@ const baseProblems = [
     sources: {
       go: findTheDuplicateNumberSource,
       TypeScript: findTheDuplicateNumberTsSource,
-      java: findTheDuplicateNumberJavaSource, dart: findTheDuplicateNumberDartSource
+      java: findTheDuplicateNumberJavaSource, dart: findTheDuplicateNumberDartSource, zig: zig_find_the_duplicate_number_source, rust: rust_find_the_duplicate_number_source
     }
   },
   {
@@ -1300,7 +1502,7 @@ const baseProblems = [
     title: '生命游戏',
     difficulty: 'Medium',
     topic: '数组',
-    sources: { go: gameOfLifeSource, TypeScript: gameOfLifeTsSource, java: gameOfLifeJavaSource, dart: gameOfLifeDartSource }
+    sources: { go: gameOfLifeSource, TypeScript: gameOfLifeTsSource, java: gameOfLifeJavaSource, dart: gameOfLifeDartSource, zig: zig_game_of_life_source, rust: rust_game_of_life_source }
   },
   {
     id: 'find-median-from-data-stream',
@@ -1311,7 +1513,7 @@ const baseProblems = [
     sources: {
       go: findMedianFromDataStreamSource,
       TypeScript: findMedianFromDataStreamTsSource,
-      java: findMedianFromDataStreamJavaSource, dart: findMedianFromDataStreamDartSource
+      java: findMedianFromDataStreamJavaSource, dart: findMedianFromDataStreamDartSource, zig: zig_find_median_from_data_stream_source, rust: rust_find_median_from_data_stream_source
     }
   },
   {
@@ -1323,7 +1525,7 @@ const baseProblems = [
     sources: {
       go: longestIncreasingSubsequenceSource,
       TypeScript: longestIncreasingSubsequenceTsSource,
-      java: longestIncreasingSubsequenceJavaSource, dart: longestIncreasingSubsequenceDartSource
+      java: longestIncreasingSubsequenceJavaSource, dart: longestIncreasingSubsequenceDartSource, zig: zig_longest_increasing_subsequence_source, rust: rust_longest_increasing_subsequence_source
     }
   },
   {
@@ -1332,7 +1534,7 @@ const baseProblems = [
     title: '零钱兑换',
     difficulty: 'Medium',
     topic: '动态规划',
-    sources: { go: coinChangeSource, TypeScript: coinChangeTsSource, java: coinChangeJavaSource, dart: coinChangeDartSource }
+    sources: { go: coinChangeSource, TypeScript: coinChangeTsSource, java: coinChangeJavaSource, dart: coinChangeDartSource, zig: zig_coin_change_source, rust: rust_coin_change_source }
   },
   {
     id: 'top-k-frequent-elements',
@@ -1343,7 +1545,7 @@ const baseProblems = [
     sources: {
       go: topKFrequentElementsSource,
       TypeScript: topKFrequentElementsTsSource,
-      java: topKFrequentElementsJavaSource, dart: topKFrequentElementsDartSource
+      java: topKFrequentElementsJavaSource, dart: topKFrequentElementsDartSource, zig: zig_top_k_frequent_elements_source, rust: rust_top_k_frequent_elements_source
     }
   },
   {
@@ -1352,7 +1554,7 @@ const baseProblems = [
     title: '字符串解码',
     difficulty: 'Medium',
     topic: '栈',
-    sources: { go: decodeStringSource, TypeScript: decodeStringTsSource, java: decodeStringJavaSource, dart: decodeStringDartSource }
+    sources: { go: decodeStringSource, TypeScript: decodeStringTsSource, java: decodeStringJavaSource, dart: decodeStringDartSource, zig: zig_decode_string_source, rust: rust_decode_string_source }
   },
   {
     id: 'partition-equal-subset-sum',
@@ -1363,7 +1565,7 @@ const baseProblems = [
     sources: {
       go: partitionEqualSubsetSumSource,
       TypeScript: partitionEqualSubsetSumTsSource,
-      java: partitionEqualSubsetSumJavaSource, dart: partitionEqualSubsetSumDartSource
+      java: partitionEqualSubsetSumJavaSource, dart: partitionEqualSubsetSumDartSource, zig: zig_partition_equal_subset_sum_source, rust: rust_partition_equal_subset_sum_source
     }
   },
   {
@@ -1375,7 +1577,7 @@ const baseProblems = [
     sources: {
       go: longestRepeatingCharacterReplacementSource,
       TypeScript: longestRepeatingCharacterReplacementTsSource,
-      java: longestRepeatingCharacterReplacementJavaSource, dart: longestRepeatingCharacterReplacementDartSource
+      java: longestRepeatingCharacterReplacementJavaSource, dart: longestRepeatingCharacterReplacementDartSource, zig: zig_longest_repeating_character_replacement_source, rust: rust_longest_repeating_character_replacement_source
     }
   },
   {
@@ -1384,7 +1586,7 @@ const baseProblems = [
     title: '路径总和 III',
     difficulty: 'Medium',
     topic: '二叉树',
-    sources: { go: pathSumIiiSource, TypeScript: pathSumIiiTsSource, java: pathSumIiiJavaSource, dart: pathSumIiiDartSource }
+    sources: { go: pathSumIiiSource, TypeScript: pathSumIiiTsSource, java: pathSumIiiJavaSource, dart: pathSumIiiDartSource, zig: zig_path_sum_iii_source, rust: rust_path_sum_iii_source }
   },
   {
     id: 'diameter-of-binary-tree',
@@ -1395,7 +1597,7 @@ const baseProblems = [
     sources: {
       go: diameterOfBinaryTreeSource,
       TypeScript: diameterOfBinaryTreeTsSource,
-      java: diameterOfBinaryTreeJavaSource, dart: diameterOfBinaryTreeDartSource
+      java: diameterOfBinaryTreeJavaSource, dart: diameterOfBinaryTreeDartSource, zig: zig_diameter_of_binary_tree_source, rust: rust_diameter_of_binary_tree_source
     }
   },
   {
@@ -1407,7 +1609,7 @@ const baseProblems = [
     sources: {
       go: subarraySumEqualsKSource,
       TypeScript: subarraySumEqualsKTsSource,
-      java: subarraySumEqualsKJavaSource, dart: subarraySumEqualsKDartSource
+      java: subarraySumEqualsKJavaSource, dart: subarraySumEqualsKDartSource, zig: zig_subarray_sum_equals_k_source, rust: rust_subarray_sum_equals_k_source
     }
   },
   {
@@ -1419,7 +1621,7 @@ const baseProblems = [
     sources: {
       go: dailyTemperaturesSource,
       TypeScript: dailyTemperaturesTsSource,
-      java: dailyTemperaturesJavaSource, dart: dailyTemperaturesDartSource
+      java: dailyTemperaturesJavaSource, dart: dailyTemperaturesDartSource, zig: zig_daily_temperatures_source, rust: rust_daily_temperatures_source
     }
   },
   {
@@ -1431,7 +1633,7 @@ const baseProblems = [
     sources: {
       go: partitionLabelsSource,
       TypeScript: partitionLabelsTsSource,
-      java: partitionLabelsJavaSource, dart: partitionLabelsDartSource
+      java: partitionLabelsJavaSource, dart: partitionLabelsDartSource, zig: zig_partition_labels_source, rust: rust_partition_labels_source
     }
   },
   {
@@ -1443,7 +1645,7 @@ const baseProblems = [
     sources: {
       go: rottingOrangesSource,
       TypeScript: rottingOrangesTsSource,
-      java: rottingOrangesJavaSource, dart: rottingOrangesDartSource
+      java: rottingOrangesJavaSource, dart: rottingOrangesDartSource, zig: zig_rotting_oranges_source, rust: rust_rotting_oranges_source
     }
   },
   {
@@ -1455,7 +1657,7 @@ const baseProblems = [
     sources: {
       go: longestCommonSubsequenceSource,
       TypeScript: longestCommonSubsequenceTsSource,
-      java: longestCommonSubsequenceJavaSource, dart: longestCommonSubsequenceDartSource
+      java: longestCommonSubsequenceJavaSource, dart: longestCommonSubsequenceDartSource, zig: zig_longest_common_subsequence_source, rust: rust_longest_common_subsequence_source
     }
   }
 ];

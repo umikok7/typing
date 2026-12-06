@@ -186,7 +186,15 @@ export function TypingArea() {
     <div className='flex flex-1 items-center justify-center overflow-hidden px-6 py-6'>
       <div className='border-border bg-surface relative h-[min(100%,56rem)] w-full max-w-5xl overflow-hidden rounded-xl border'>
         <div ref={wrapperRef} className='no-scrollbar absolute inset-0 overflow-auto'>
-          <div className='relative min-h-full' style={{ height: contentHeight }}>
+          <div className='relative min-h-full w-max min-w-full' style={{ height: contentHeight }}>
+            <pre
+              aria-hidden='true'
+              className='invisible m-0 w-max p-8 font-mono text-lg leading-[29px] whitespace-pre [tab-size:4]'
+            >
+              {source}
+              {'\n'}
+              {input}
+            </pre>
             <div
               aria-hidden='true'
               className='pointer-events-none absolute inset-0 select-none overflow-hidden opacity-40'

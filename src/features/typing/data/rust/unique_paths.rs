@@ -1,0 +1,25 @@
+// Adapted from LeetCode-in-Rust, MIT licensed; see LICENSE-MIT and NOTICE.md.
+impl Solution {
+    pub fn unique_paths(m: i32, n: i32) -> i32 {
+        let m = m as usize;
+        let n = n as usize;
+        let mut dp = vec![vec![0; n]; m];
+
+        // Initialize the first row and first column
+        for i in 0..m {
+            dp[i][0] = 1;
+        }
+        for j in 0..n {
+            dp[0][j] = 1;
+        }
+
+        // Fill the DP table
+        for i in 1..m {
+            for j in 1..n {
+                dp[i][j] = dp[i - 1][j] + dp[i][j - 1];
+            }
+        }
+
+        dp[m - 1][n - 1]
+    }
+}
